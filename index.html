@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a passionate web developer showcasing projects, skills, and expertise in modern web technologies.">
+    <meta property="og:title" content="Developer Portfolio - Web Developer & Designer">
+    <meta property="og:description" content="Explore my projects, skills, and experience in web development.">
+    <meta property="og:type" content="website">
+    <title>Developer Portfolio | Web Developer & Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav class="nav-container">
+            <a href="#about" class="logo">Portfolio</a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="sun-icon">&#9728;</span>
+                    <span class="moon-icon">&#9790;</span>
+                </button>
+                
+                <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#skills" class="mobile-nav-link">Skills</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- About/Hero Section -->
+        <section id="about" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-title">Abdul Wahab</h1>
+                    <h2 class="hero-subtitle">Full-Stack Web Developer</h2>
+                    <p class="hero-description">
+                        I'm a passionate developer with expertise in building modern web applications.
+                        I love creating intuitive user experiences and solving complex problems
+                        with clean, efficient code.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            View Projects
+                            <span class="arrow-down">&#8595;</span>
+                        </a>
+                        <a href="#" class="btn btn-outline">
+                            <span class="file-icon">&#128196;</span>
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="image-glow"></div>
+                    <img src="/assets/profile_pic.JPG" 
+                         alt="Alex Johnson - Web Developer" 
+                         class="profile-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <p class="section-description">
+                        Here are the technologies and tools I work with to build modern web applications.
+                    </p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">&#60;/&#62;</div>
+                        <h3 class="skill-name">HTML5 & CSS3</h3>
+                        <p class="skill-category">Frontend</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">JS</div>
+                        <h3 class="skill-name">JavaScript</h3>
+                        <p class="skill-category">Frontend</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#9883;</div>
+                        <h3 class="skill-name">React</h3>
+                        <p class="skill-category">Frontend</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#9741;</div>
+                        <h3 class="skill-name">Node.js</h3>
+                        <p class="skill-category">Backend</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">TS</div>
+                        <h3 class="skill-name">TypeScript</h3>
+                        <p class="skill-category">Languages</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#128451;</div>
+                        <h3 class="skill-name">MySQL</h3>
+                        <p class="skill-category">Database</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#128737;</div>
+                        <h3 class="skill-name">Git & GitHub</h3>
+                        <p class="skill-category">Tools</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#128241;</div>
+                        <h3 class="skill-name">Responsive Design</h3>
+                        <p class="skill-category">Frontend</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-description">
+                        Here are some of my recent projects that showcase my skills and experience
+                        in building modern web applications.
+                    </p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Projects -->
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="/assets/project1.png" 
+                                 alt="Analytics Dashboard">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Upwote Hub</h3>
+                            <p class="project-description">
+                                An online platform that helps users to Plan their tours. It offers voting and dynamic searching system using Geolocation to provide better experience to users.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">NextJs</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Cloudinary</span>
+                                <span class="tag">Geolocation</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <span>&#128279;</span> Live Demo
+                                </a>
+                                <a href="https://github.com/wahab8976/Travel-Blogs" target="_blank" class="btn btn-outline btn-sm">
+                                    <span>&#128187;</span> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-description">
+                        Have a project in mind or want to collaborate? Feel free to reach out!
+                    </p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">&#9993;</div>
+                            <div>
+                                <h3>Email</h3>
+                                <a href="mailto:aw792100@gmail.com">aw792100@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">&#128205;</div>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Gujrat, PB</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h3>Follow Me</h3>
+                            <div class="social-icons">
+                                <a href="https://github.com/wahab8976" target="_blank" class="social-btn" aria-label="GitHub">
+                                    <span>GH</span>
+                                </a>
+                                <a href="https://www.linkedin.com/in/abdul-wahab-547667311" target="_blank"  class="social-btn" aria-label="LinkedIn">
+                                    <span>in</span>
+                                </a>
+                                <a href="https://x.com/segFaultWahab" target="_blank" class="social-btn" aria-label="Twitter">
+                                    <span>X</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <span>&#10148;</span> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">Made with &#10084; by Abdul Wahab</p>
+            
+            <div class="footer-social">
+                <a href="https://github.com/wahab8976" target="_blank" aria-label="GitHub">GH</a>
+                <a href="https://www.linkedin.com/in/abdul-wahab-547667311" target="_blank"aria-label="LinkedIn">in</a>
+                <a href="https://x.com/segFaultWahab" target="_blank"aria-label="Twitter">X</a>
+            </div>
+            
+            <p class="copyright">&copy; 2025 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
